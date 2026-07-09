@@ -1,0 +1,59 @@
+
+\usepackage{fontspec}
+\defaultfontfeatures[\sffamily, \rmfamily]{
+  Ligatures={TeX, Contextual}, % Numbers=OldStyle, Discretionary, Historic
+}
+
+% \usepackage{fourier-otf} % loads erewhon text and math
+% % \setmainfont{Erewhon}[ % [Numbers=OldStyle], use with no-math option for fontspec; nice sombre and seeriuos font, slightly oldish
+% %   Extension=.otf,
+% %   UprightFont=*-Regular,
+% %   ItalicFont=*-Italic,
+% %   BoldFont=*-Bold,
+% %   BoldItalicFont=*-BoldItalic,
+% %   SlantedFont=*-RegularSlanted,
+% %   BoldSlantedFont=*-BoldSlanted,
+% % ] % this is somehow required to activate bold smallcaps
+
+\setmainfont{Cardo} % very nice, greek-ish, hard-pointy serifs
+% % \setmainfont{Tex Gyre ScholaX} % this looks quite nice, very oldschool
+% % \setmainfont{Crimson} % lots of stuff supported, like Minion, roundish
+
+% \setsansfont{TeX Gyre Heros}%
+% % \setsansfont{TUM Neue Helvetica}
+% % \setsansfont{Cabin} % This is nove but less formal?
+% % \setsansfont{Gillius ADF}
+
+% \setmonofont{IBMPlexMono}[%
+%   Extension=.otf,
+%   UprightFont=*-Regular,
+%   ItalicFont=*-Italic,
+%   BoldFont=*-Bold,
+%   BoldItalicFont=*-BoldItalic,
+%   FontFace={l}{n}{*-Light},
+%   FontFace={l}{it}{*-Italic},
+%   FontFace={el}{n}{*-ExtraLight},
+%   FontFace={el}{it}{*-ExtraLightItalic},
+%   FontFace={md}{n}{*-Medium},
+%   FontFace={md}{it}{*-MediumItalic},
+%   FontFace={sb}{n}{*-SemiBold},
+%   FontFace={sb}{it}{*-SemiBoldItalic},
+%   FontFace={tx}{n}{*-Text},
+%   FontFace={tx}{it}{*-TextItalic},
+%   FontFace={th}{n}{*-Thin},
+%   FontFace={th}{it}{*-ThinItalic},
+%   Scale=MatchLowercase,
+% ]% throws erros due to unavailable smallcaps if package hyphenat is used
+
+\usepackage[main=british, ngerman]{babel}
+
+% typography
+\usepackage[babel]{microtype}
+\usepackage{ellipsis} % fixes unsymmetric space after \dots
+\usepackage{embrac} % upright brackets in italic text
+\usepackage[english]{selnolig} % ligatures for compound words disabled
+
+\usepackage{enumitem} % more modern enumerate, more setting (e.g. protruding labels [itemindent=-2.5em])
+\setlist[enumerate]{itemindent=-2.5em}
+\setlist[itemize]{itemindent=-2.5em}
+\renewcommand\labelitemi{$\vcenter{\hbox{\scriptsize$\bullet$}}$} % smaller bullets
